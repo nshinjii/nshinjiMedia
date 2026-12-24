@@ -4,9 +4,14 @@ Gaming, music and streaming site for Nshinji, published at https://nshinjimedia.
 
 ## Website
 
-`index.html` is a one-page link-in-bio profile (click to enter, brick name, badges, typing bio, socials, latest video and Short, Dubby code, view counter). The latest video and Short come from the public uploads for YouTube channel `UCIa-bzHuoaBa6HxGaRTyA7g`. Discord is `e9vg` (copy button).
+`index.html` is the whole home page, with its script. Styles are in `assets/site.css`. The font is Gabarito (open source), served from `assets/`.
 
-To change the typing lines, edit `LINES` in the script. Badges, socials and link buttons are plain HTML in the card.
+- The three marks in the logo are a play button, sound bars and a live dot, for videos, music and streams.
+- **Videos:** the top of the page shows the newest long video from YouTube channel `UCIa-bzHuoaBa6HxGaRTyA7g`, or the newest Short if there are no long ones. Other uploads go in a row underneath.
+- That channel also carries Byco's web design videos. Titles that mention websites, web design or Byco are left out by the `BYCO` pattern in the script, and so is anything YouTube has no thumbnail for.
+- **Music:** the track list and the number of tracks are typed into the HTML. Update them when new music comes out.
+- **Streams:** Twitch channel `nshinjii`.
+- YouTube, Spotify and Twitch load only when someone presses play. If that changes, update `privacy.html`.
 
 ## Publishing and automatic updates
 
@@ -15,5 +20,7 @@ GitHub Pages uses the `.github/workflows/youtube.yml` workflow. It runs on pushe
 The workflow fetches the latest YouTube RSS entries, merges them with the previous published archive, and publishes `content.json` alongside the website. The browser checks for updates every five minutes while visible. Existing uploads are kept when YouTube is unavailable; views only update where the feed provides them.
 
 To update the design, edit `index.html`, commit to `main`, and confirm the latest **Update YouTube Videos** run succeeds. Keep the `let uploads=[...],videoFilter=` seed declaration intact: the workflow reads it as its initial archive.
+
+`index.html`, `privacy.html`, `404.html`, `robots.txt`, `sitemap.xml` and the `assets` folder are copied into the published site by the workflow. Add any other new file to its **Prepare website** step or it won't be published.
 
 `CNAME` stores the custom domain. Preserve it when publishing. No secrets or API keys are needed for the public feed.

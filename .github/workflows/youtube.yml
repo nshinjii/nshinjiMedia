@@ -81,7 +81,8 @@ jobs:
       - uses: actions/configure-pages@v5
       - name: Prepare website
         run: |
-          cp index.html CNAME game-*.mp4 game-*.jpg _site/
+          cp index.html privacy.html 404.html robots.txt sitemap.xml CNAME game-*.mp4 game-*.jpg _site/
+          cp -r assets _site/
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v4
         with:
