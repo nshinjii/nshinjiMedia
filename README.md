@@ -6,7 +6,7 @@ Gaming, music and streaming site for Nshinji, published at https://nshinjimedia.
 
 `index.html` is the whole home page, with its script. Styles are in `assets/site.css`. The font is Archivo (open source), served from `assets/`, the same one Byco uses.
 
-- Black and white only. The logo, headline word, video still, tiles and panels are cut on the same diagonal as the B in the Byco logo (9.2 up over 64 across).
+- Black and white with one yellow (`--sun`, taken from the video artwork), plus full-colour thumbnails and the YouTube and Spotify icon colours. No purple. The logo, headline word, video still, tiles and panels are cut on the same diagonal as the B in the Byco logo (9.2 up over 64 across).
 - **Player card:** Video, Music and Stream. Video shows the newest long video from YouTube channel `UCIa-bzHuoaBa6HxGaRTyA7g`, or the newest Short if there are no long ones. Other uploads go in a row underneath.
 - That channel also carries Byco's web design videos. Titles that mention websites, web design or Byco are left out by the `BYCO` pattern in the script, and so is anything YouTube has no thumbnail for.
 - **Music:** the track list and the number of tracks are typed into the HTML. Update them when new music comes out.
