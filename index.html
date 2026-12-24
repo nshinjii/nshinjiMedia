@@ -2,204 +2,27 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://i.ytimg.com https://img.youtube.com; connect-src 'self' https://abacus.jasoncameron.dev; frame-src https://www.youtube-nocookie.com; base-uri 'none'; object-src 'none'; form-action 'none'; worker-src 'none'; manifest-src 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://i.ytimg.com; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://open.spotify.com https://player.twitch.tv; base-uri 'none'; object-src 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>nshinji · gaming, music &amp; streams</title>
-<meta name="description" content="nshinji: OG Fortnite and Roblox videos, Shorts, Twitch streams and music. Every link in one place.">
-<meta name="theme-color" content="#07060a">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nshinji Media: gaming videos, music and streams</title>
+<meta name="description" content="Watch, listen and catch the stream. Gaming videos, music and Twitch streams by nshinji, from Wales.">
+<meta name="theme-color" content="#ff3b21">
 <link rel="canonical" href="https://nshinjimedia.co.uk/">
-<meta property="og:type" content="profile">
-<meta property="og:title" content="nshinji">
-<meta property="og:description" content="Gaming, music and streams. Every link in one place.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nshinji Media">
+<meta property="og:title" content="Nshinji Media">
+<meta property="og:description" content="Gaming videos, music and streams by nshinji.">
 <meta property="og:url" content="https://nshinjimedia.co.uk/">
-<meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='14' y='2' width='14' height='8' rx='2' fill='%237c3aed'/%3E%3Crect x='36' y='2' width='14' height='8' rx='2' fill='%237c3aed'/%3E%3Crect x='2' y='8' width='60' height='54' rx='8' fill='%237c3aed'/%3E%3Cpath d='M19 52V20h7l12 19V20h7v32h-7L26 33v19z' fill='%23fff'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-<style>
-/* colours in OKLCH so equal lightness looks equal */
-:root{
-  --bg:oklch(0.12 0.02 295);--ink:oklch(0.96 0.01 300);--muted:oklch(0.72 0.04 295);
-  --accent:oklch(0.56 0.24 293);--accent-hi:oklch(0.72 0.18 293);--accent-lo:oklch(0.40 0.20 293);
-  --glass:oklch(0.18 0.03 295 / .62);--line:oklch(0.72 0.18 293 / .24);--ok:oklch(0.80 0.19 150);
-  --ease-out:cubic-bezier(0.32,0.72,0,1);--ease-io:cubic-bezier(0.77,0,0.175,1);
-  color-scheme:dark;interpolate-size:allow-keywords}
-*{box-sizing:border-box;margin:0}
-html,body{height:100%}
-body{background:var(--bg);color:var(--ink);font-family:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;line-height:1.45}
-a{color:inherit}
-button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-:focus-visible{outline:2px solid var(--accent-hi);outline-offset:3px;border-radius:8px}
-[hidden]{display:none!important}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-p,b{text-wrap:pretty}
-
-/* background */
-#bg{position:fixed;inset:0;width:100%;height:100%;z-index:0}
-.aurora{position:fixed;inset:-20%;z-index:0;pointer-events:none;filter:blur(80px);opacity:.75}
-.aurora i{position:absolute;border-radius:50%;mix-blend-mode:screen;animation:drift 22s ease-in-out infinite alternate}
-.aurora i:nth-child(1){width:46vmax;height:46vmax;left:8%;top:6%;background:oklch(0.40 0.20 293)}
-.aurora i:nth-child(2){width:38vmax;height:38vmax;right:4%;top:30%;background:oklch(0.52 0.23 293);animation-duration:28s;animation-delay:-6s;opacity:.7}
-.aurora i:nth-child(3){width:30vmax;height:30vmax;left:30%;bottom:-4%;background:oklch(0.28 0.14 293);animation-duration:32s;animation-delay:-12s}
-@keyframes drift{to{transform:translate(6vmax,-5vmax) scale(1.15)}}
-.grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-.vignette{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse at center,transparent 40%,rgba(0,0,0,.75))}
-
-/* click to enter */
-.gate{position:fixed;inset:0;z-index:50;display:grid;place-items:center;background:#030205;cursor:pointer;transition:opacity .7s ease,visibility .7s}
-.gate.gone{opacity:0;visibility:hidden}
-.gate p{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:clamp(.95rem,.8rem + .6vw,1.25rem);letter-spacing:.35em;color:var(--ink);animation:breathe 2.4s ease-in-out infinite;text-shadow:0 0 18px var(--accent)}
-.gate small{display:block;margin-top:14px;text-align:center;letter-spacing:.1em;color:var(--muted);font-size:.75rem}
-@keyframes breathe{50%{opacity:.35}}
-
-/* layout */
-.stage{position:relative;z-index:2;min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr);place-items:center;padding:max(28px,env(safe-area-inset-top)) 16px max(28px,env(safe-area-inset-bottom))}
-.card{width:min(100%,540px);min-width:0;position:relative;padding:26px 24px 20px;border-radius:26px;background:var(--glass);border:1px solid var(--line);-webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%);box-shadow:0 0 0 1px rgba(255,255,255,.03) inset,0 30px 90px -20px oklch(0.56 0.24 293 / .55),0 0 60px -10px oklch(0.62 0.22 293 / .35);transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .2s ease-out;opacity:0}
-/* tip: enter from 0.97, never from 0 */
-@keyframes enter{from{opacity:0;scale:.97;translate:0 10px}}
-.entered .card{opacity:1;animation:enter 600ms var(--ease-out) .1s backwards}
-.card::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;background:conic-gradient(from var(--a,0deg),oklch(0.72 0.18 293),transparent 25%,transparent 50%,oklch(0.56 0.24 293) 75%,oklch(0.72 0.18 293));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;animation:orbit 8s linear infinite}
-@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
-@keyframes orbit{to{--a:360deg}}
-
-/* top actions */
-.top-acts{position:absolute;z-index:5;top:14px;right:14px;display:flex;gap:6px}
-.top-acts .ib{position:relative;min-width:44px;height:44px;padding:0 12px;border-radius:14px;display:inline-flex;align-items:center;gap:6px;background:oklch(1 0 0 / .05);border:1px solid oklch(1 0 0 / .07);font-variant-numeric:tabular-nums;font-size:.875rem;transition:scale 150ms ease-out,background-color .2s,color .2s}
-.top-acts .ib:hover{background:oklch(0.56 0.24 293 / .22)}
-.top-acts .ib svg{width:18px;height:18px}
-.like[aria-pressed="true"]{color:oklch(0.72 0.2 350)}
-.like[aria-pressed="true"] svg{animation:heart .45s var(--ease-out)}
-@keyframes heart{40%{scale:1.35}}
-.like .sync{position:absolute;left:10px;right:10px;bottom:6px;height:2px;border-radius:2px;background:currentColor;transform-origin:left;scale:0 1;opacity:0}
-.like.syncing .sync{opacity:.7;animation:sync .7s var(--ease-io) forwards}
-@keyframes sync{to{scale:1 1}}
-
-/* share popover, opens out of the button */
-.share-pop{position:absolute;top:62px;right:14px;z-index:6;min-width:200px;padding:6px;border-radius:16px;background:oklch(0.16 0.03 295 / .97);border:1px solid var(--line);box-shadow:0 20px 50px -10px #000;transform-origin:top right;transition:opacity 200ms var(--ease-out),scale 200ms var(--ease-out);opacity:0;scale:.9;pointer-events:none}
-.share-pop.on{opacity:1;scale:1;pointer-events:auto}
-.share-pop button,.share-pop a{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:0 12px;border-radius:10px;text-decoration:none;font-size:.9375rem}
-.share-pop button:hover,.share-pop a:hover{background:oklch(0.56 0.24 293 / .2)}
-.share-pop svg{width:18px;height:18px;color:var(--accent-hi)}
-
-/* profile head */
-.head{display:flex;flex-direction:column;align-items:center;text-align:center}
-.avatar{position:relative;width:100px;height:100px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,oklch(0.70 0.19 293),oklch(0.42 0.21 293) 70%);box-shadow:0 0 0 4px var(--bg),0 0 0 6px var(--accent),0 0 40px 6px oklch(0.62 0.22 293 / .55)}
-.avatar svg{width:54px;height:54px}
-.avatar::after{content:"";position:absolute;right:4px;bottom:6px;width:18px;height:18px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px oklch(0.16 0.03 295)}
-.ring{position:absolute;inset:-14px;border-radius:50%;border:1px dashed oklch(0.72 0.18 293 / .45);animation:spin 18s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-
-.bricks{display:flex;gap:5px;margin-top:22px;justify-content:center}
-.bricks span{position:relative;display:grid;place-items:center;width:clamp(34px,8.5vw,44px);height:clamp(36px,9vw,46px);border-radius:6px;background:linear-gradient(180deg,oklch(0.62 0.22 293),oklch(0.50 0.23 293));font-weight:800;font-size:clamp(1.25rem,1rem + 1.2vw,1.65rem);color:#fff;box-shadow:0 4px 0 var(--accent-lo),0 10px 18px -6px oklch(0.56 0.24 293 / .8);transition:translate 150ms ease-out,box-shadow 150ms ease-out;animation:pop .6s cubic-bezier(.3,1.6,.5,1) backwards paused;animation-delay:calc(var(--i) * 60ms + .3s);cursor:pointer;user-select:none}
-.bricks span::before,.bricks span::after{content:"";position:absolute;top:-6px;width:28%;height:7px;border-radius:3px 3px 1px 1px;background:oklch(0.62 0.22 293)}
-.bricks span::before{left:14%}.bricks span::after{right:14%}
-/* affordance: the brick presses into the wall */
-.bricks span:active{translate:0 4px;box-shadow:0 0 0 var(--accent-lo),0 4px 10px -6px oklch(0.56 0.24 293 / .8)}
-.entered .bricks span{animation-play-state:running}
-@keyframes pop{from{transform:translateY(-30px) scale(.6);opacity:0}}
-.handle{margin-top:12px;font-family:"JetBrains Mono",monospace;font-size:.875rem;color:var(--muted);letter-spacing:.02em}
-
-.badges{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap;justify-content:center;list-style:none;padding:0}
-.badge{position:relative;display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:oklch(0.56 0.24 293 / .16);border:1px solid var(--line)}
-.badge svg{width:18px;height:18px;color:var(--accent-hi)}
-.tip{position:absolute;left:50%;white-space:nowrap;padding:6px 10px;border-radius:8px;background:#000;border:1px solid var(--line);font-size:.8125rem;opacity:0;pointer-events:none;z-index:8;transition:opacity 120ms,translate 120ms var(--ease-out)}
-.badge .tip{bottom:calc(100% + 8px);translate:-50% 4px}
-.has-tip.show .tip{opacity:1;translate:-50% 0}
-
-.typed{margin-top:14px;min-height:1.6em;font-size:1.0625rem}
-.typed .cur{display:inline-block;width:2px;height:1.05em;margin-left:2px;vertical-align:-2px;background:var(--accent-hi);animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-.meta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;font-size:.875rem;color:var(--muted);font-variant-numeric:tabular-nums}
-.meta span{display:inline-flex;align-items:center;gap:6px}
-.meta svg{width:16px;height:16px}
-
-/* socials */
-.socials{display:flex;justify-content:center;flex-wrap:wrap;gap:4px;margin-top:16px}
-.soc{position:relative;display:grid;place-items:center;width:46px;height:46px;border-radius:14px;color:var(--ink);text-decoration:none;transition:translate .2s var(--ease-out),scale 150ms ease-out,color .2s,filter .2s}
-.soc svg{width:24px;height:24px}
-.soc:hover{translate:0 -4px;color:var(--b);filter:drop-shadow(0 0 10px var(--b))}
-.soc .tip{top:calc(100% + 2px);translate:-50% -4px;font-size:.75rem;padding:3px 8px}
-.soc.has-tip.show .tip{translate:-50% 0}
-
-/* press feedback on everything tappable */
-.lk:active,.soc:active,.ib:active,.tabs button:active,.vid:active,.sh:active,.more-btn:active{scale:.97}
-
-/* tabs: sliding pill that can change course mid-move */
-.tabs{position:relative;display:grid;grid-template-columns:repeat(3,1fr);margin-top:20px;padding:4px;border-radius:16px;background:oklch(1 0 0 / .05);border:1px solid oklch(1 0 0 / .06)}
-.tabs .pill{position:absolute;top:4px;bottom:4px;left:4px;width:calc((100% - 8px)/3);border-radius:12px;background:var(--accent);box-shadow:0 6px 20px -6px var(--accent);translate:calc(var(--t,0) * 100%) 0;transition:translate 380ms var(--ease-out)}
-.tabs button{position:relative;z-index:1;min-height:44px;border-radius:12px;font-weight:500;font-size:.9375rem;color:var(--muted);transition:color .25s,scale 150ms ease-out}
-.tabs button[aria-selected="true"]{color:#fff}
-.panes{position:relative;margin-top:14px;overflow:hidden;contain:paint}
-.pane{transition:translate 350ms var(--ease-io),opacity 350ms var(--ease-io)}
-.pane[data-out]{position:absolute;inset:0 0 auto 0}
-.pane.from-right{translate:100% 0;opacity:0}
-.pane.from-left{translate:-100% 0;opacity:0}
-
-/* link stack, staggered in */
-.links{display:grid;gap:8px}
-.lk{display:flex;align-items:center;gap:14px;padding:10px 12px;border-radius:16px;background:oklch(1 0 0 / .04);border:1px solid oklch(1 0 0 / .06);text-decoration:none;color:var(--ink);transition:background-color .2s,border-color .2s,translate .2s var(--ease-out),scale 150ms ease-out;min-height:64px;text-align:left;width:100%}
-.lk:hover{background:oklch(0.56 0.24 293 / .16);border-color:var(--line);translate:0 -2px}
-.entered .links .lk{animation:enter 450ms var(--ease-out) backwards;animation-delay:calc(600ms + var(--n) * 70ms)}
-.lk .th{flex:none;width:96px;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:oklch(0.2 0.03 295);position:relative}
-.lk .th.v{width:44px;aspect-ratio:9/16}
-.lk .th img{width:100%;height:100%;object-fit:cover;display:block}
-.lk .ic{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:oklch(0.56 0.24 293 / .2);color:var(--accent-hi)}
-.lk .ic svg{width:22px;height:22px}
-.lk .tx{min-width:0;flex:1}
-.lk small,.sec-l{display:block;font-family:"JetBrains Mono",monospace;font-size:.6875rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-hi)}
-.lk b{font-weight:500;font-size:.9375rem;line-height:1.3;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
-.lk .go{flex:none;width:18px;height:18px;color:var(--muted)}
-.lk code{font-family:"JetBrains Mono",monospace;font-weight:500;background:oklch(0.56 0.24 293 / .3);padding:1px 6px;border-radius:5px}
-.play{position:absolute;inset:0;display:grid;place-items:center}
-.play i{width:34px;height:34px;border-radius:50%;background:oklch(0 0 0 / .55);display:grid;place-items:center;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
-/* optical centre: nudge the triangle right so it looks centred */
-.play i::before{content:"";margin-left:3px;border-left:11px solid #fff;border-top:7px solid transparent;border-bottom:7px solid transparent}
-
-/* videos grid */
-.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.vid{display:block;text-align:left;border-radius:14px;overflow:hidden;background:oklch(1 0 0 / .04);border:1px solid oklch(1 0 0 / .06);transition:border-color .2s,translate .2s var(--ease-out),scale 150ms ease-out}
-.vid:hover{border-color:var(--line);translate:0 -2px}
-.vid .th{position:relative;aspect-ratio:16/9;background:oklch(0.2 0.03 295)}
-.vid img{width:100%;height:100%;object-fit:cover;display:block}
-.vid b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;padding:8px 10px 10px;font-weight:500;font-size:.8125rem;line-height:1.3}
-.more-btn{display:flex;justify-content:center;align-items:center;gap:8px;width:100%;min-height:48px;margin-top:10px;border-radius:14px;background:oklch(1 0 0 / .04);border:1px solid oklch(1 0 0 / .06);text-decoration:none;font-weight:500;font-size:.9375rem;transition:background-color .2s,scale 150ms ease-out}
-.more-btn:hover{background:oklch(0.56 0.24 293 / .16)}
-.more-btn svg{width:16px;height:16px}
-
-/* shorts strip: drag with rubber-band ends */
-.strip{overflow:hidden;contain:paint;margin-inline:-24px;padding-inline:24px;cursor:grab;touch-action:pan-y}
-.strip.drag{cursor:grabbing}
-.track{display:flex;gap:10px;width:max-content;will-change:transform}
-.sh{flex:none;width:132px;text-align:left;border-radius:14px;overflow:hidden;background:oklch(1 0 0 / .04);border:1px solid oklch(1 0 0 / .06);transition:border-color .2s,scale 150ms ease-out;user-select:none;-webkit-user-drag:none}
-.sh:hover{border-color:var(--line)}
-.sh .th{position:relative;aspect-ratio:9/16;background:oklch(0.2 0.03 295)}
-.sh img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
-.sh b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;padding:8px 9px 10px;font-weight:500;font-size:.75rem;line-height:1.3}
-.hint{margin-top:8px;text-align:center;font-size:.75rem;color:var(--muted)}
-.empty{padding:28px 12px;text-align:center;color:var(--muted)}
-
-/* player: thumbnail grows into it */
-.player{position:fixed;inset:0;z-index:70;display:grid;place-items:center;padding:16px;background:oklch(0.08 0.02 295 / .9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
-.player .frame{position:relative;width:min(100%,960px);aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000;box-shadow:0 40px 100px -20px oklch(0.56 0.24 293 / .6);view-transition-name:vid}
-.player.short .frame{width:auto;height:min(86svh,calc((100vw - 32px)*16/9));aspect-ratio:9/16}
-.player img,.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
-.player .x{position:absolute;top:max(14px,env(safe-area-inset-top));right:14px;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:oklch(1 0 0 / .1);font-size:1.6rem;line-height:1}
-.player .yt{position:absolute;bottom:max(16px,env(safe-area-inset-bottom));left:50%;translate:-50% 0;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:12px;background:oklch(1 0 0 / .1);text-decoration:none;font-size:.875rem;white-space:nowrap}
-::view-transition-group(vid){animation-duration:420ms;animation-timing-function:cubic-bezier(0.32,0.72,0,1)}
-
-.foot{margin-top:16px;text-align:center;font-size:.75rem;color:var(--muted);font-family:"JetBrains Mono",monospace;letter-spacing:.04em}
-.toast{position:fixed;left:50%;bottom:max(24px,env(safe-area-inset-bottom));z-index:80;padding:10px 16px;border-radius:12px;background:#000;border:1px solid var(--line);font-size:.875rem;translate:-50% 0;transform:translateY(140px);transition:transform 300ms var(--ease-out);pointer-events:none}
-.toast.on{transform:translateY(0)}
-.spark{position:fixed;z-index:40;width:6px;height:6px;border-radius:50%;pointer-events:none;background:var(--accent-hi);box-shadow:0 0 10px var(--accent);animation:fade .7s forwards}
-@keyframes fade{to{opacity:0;transform:translateY(14px) scale(.2)}}
-
-@media (max-width:420px){.card{padding:22px 16px 18px;border-radius:22px}.strip{margin-inline:-16px;padding-inline:16px}.lk .th{width:80px}.socials{gap:2px}.soc{width:42px;height:44px}.soc svg{width:22px;height:22px}.top-acts{top:10px;right:10px}}
-@media (max-width:360px){.card{padding-inline:12px}.strip{margin-inline:-12px;padding-inline:12px}.soc{width:35px}.soc svg{width:20px;height:20px}.top-acts .ib .n{display:none}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.card{opacity:1}}
-</style>
+<meta property="og:image" content="https://nshinjimedia.co.uk/assets/og-image.png">
+<meta property="og:image:alt" content="The word nshinji in black on red, with a play button, sound bars and a live dot above the i, j and i">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
 </head>
-<body>
+<body class="is-watch">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-yt" viewBox="0 0 24 24"><path fill="currentColor" d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.87.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81M9.55 15.57V8.43L15.82 12z"/></symbol>
   <symbol id="i-tt" viewBox="0 0 24 24"><path fill="currentColor" d="M12.53.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03a10.4 10.4 0 0 1-5.82-1.9c-.01 2.92.01 5.84-.02 8.75a7.6 7.6 0 0 1-1.35 3.94 7.4 7.4 0 0 1-5.91 3.21 7.3 7.3 0 0 1-4.08-1.03A7.6 7.6 0 0 1 1.6 17.25c-.02-.5-.03-1-.01-1.49a7.5 7.5 0 0 1 2.58-4.96 7.4 7.4 0 0 1 6.15-1.72c.02 1.48-.04 2.96-.04 4.44a3.4 3.4 0 0 0-3.02.37 3.4 3.4 0 0 0-1.36 1.75c-.21.51-.15 1.07-.14 1.61a3.4 3.4 0 0 0 3.5 2.87 3.4 3.4 0 0 0 2.77-1.61c.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07"/></symbol>
@@ -208,344 +31,201 @@ p,b{text-wrap:pretty}
   <symbol id="i-snap" viewBox="0 0 24 24"><path fill="currentColor" d="M12.21.79c.99 0 4.35.28 5.93 3.82.53 1.2.4 3.22.3 4.85l-.03.57c.07.05.2.09.4.09.3-.02.66-.12 1.03-.3.17-.08.35-.1.47-.1.18 0 .36.03.5.09.46.15.74.48.74.84q.02.67-1.21 1.17l-.35.12c-.45.13-1.14.36-1.33.81-.09.22-.06.52.12.87l.02.01c.06.14 1.52 3.48 4.79 4.02.25.04.43.27.42.51a.6.6 0 0 1-.05.22c-.24.57-1.27.99-3.14 1.27-.06.09-.12.38-.17.57l-.13.55c-.08.27-.27.41-.56.41h-.03a3 3 0 0 1-.54-.08 6 6 0 0 0-1.27-.13c-.3 0-.6.01-.91.07-.6.1-1.12.47-1.72.89-.86.6-1.83 1.29-3.3 1.29h-.33c-1.47 0-2.43-.68-3.28-1.29-.6-.42-1.11-.78-1.71-.89a7 7 0 0 0-.93-.07c-.54 0-.96.09-1.27.15a3 3 0 0 1-.54.07c-.37 0-.52-.22-.58-.42l-.14-.57c-.04-.18-.1-.49-.16-.57-1.92-.22-2.95-.64-3.19-1.23a.6.6 0 0 1-.06-.22.5.5 0 0 1 .42-.51c3.27-.54 4.73-3.88 4.79-4.02l.02-.03c.18-.35.22-.65.12-.87-.2-.43-.89-.66-1.33-.81l-.35-.12c-1.1-.43-1.26-.93-1.2-1.27.09-.48.68-.8 1.17-.8.15 0 .27.03.38.08.42.19.79.3 1.1.3.24 0 .39-.06.47-.1l-.05-.57c-.1-1.63-.22-3.65.31-4.84C7.39 1.08 10.74.81 11.73.81z"/></symbol>
   <symbol id="i-spot" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24m5.52 17.34c-.24.36-.66.48-1.02.24-2.82-1.74-6.36-2.1-10.56-1.14-.42.12-.78-.18-.9-.54-.12-.42.18-.78.54-.9 4.56-1.02 8.52-.6 11.64 1.32.42.18.48.66.3 1.02m1.44-3.3c-.3.42-.84.6-1.26.3-3.24-1.98-8.16-2.58-11.94-1.38-.48.12-1.02-.12-1.14-.6s.12-1.02.6-1.14c4.38-1.32 9.78-.66 13.5 1.62.36.18.54.78.24 1.2m.12-3.36C15.24 8.4 8.82 8.16 5.16 9.3c-.6.18-1.2-.18-1.38-.72-.18-.6.18-1.2.72-1.38 4.26-1.26 11.28-1.02 15.72 1.62.54.3.72 1.02.42 1.56-.3.42-1.02.6-1.56.3"/></symbol>
   <symbol id="i-dc" viewBox="0 0 24 24"><path fill="currentColor" d="M20.32 4.37a19.8 19.8 0 0 0-4.89-1.52.07.07 0 0 0-.08.04c-.21.38-.44.87-.61 1.25a18.3 18.3 0 0 0-5.49 0 13 13 0 0 0-.62-1.25.08.08 0 0 0-.08-.04 19.7 19.7 0 0 0-4.88 1.52.1.1 0 0 0-.03.03C.53 9.05-.32 13.58.1 18.06a.08.08 0 0 0 .03.06 19.9 19.9 0 0 0 5.99 3.03.08.08 0 0 0 .08-.03c.46-.63.87-1.3 1.23-1.99a.08.08 0 0 0-.04-.11 13 13 0 0 1-1.87-.89.08.08 0 0 1-.01-.13l.37-.29a.07.07 0 0 1 .08-.01c3.93 1.79 8.18 1.79 12.06 0a.07.07 0 0 1 .08.01l.37.29a.08.08 0 0 1-.01.13 12 12 0 0 1-1.87.89.08.08 0 0 0-.04.11c.36.7.77 1.36 1.22 1.99a.08.08 0 0 0 .09.03 19.8 19.8 0 0 0 6-3.03.08.08 0 0 0 .03-.05c.5-5.18-.84-9.67-3.55-13.66a.06.06 0 0 0-.03-.03M8.02 15.33c-1.18 0-2.16-1.09-2.16-2.42s.96-2.42 2.16-2.42c1.21 0 2.18 1.1 2.16 2.42 0 1.33-.96 2.42-2.16 2.42m7.97 0c-1.18 0-2.15-1.09-2.15-2.42s.95-2.42 2.15-2.42c1.21 0 2.18 1.1 2.16 2.42 0 1.33-.95 2.42-2.16 2.42"/></symbol>
-  <symbol id="i-arr" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></symbol>
-  <symbol id="i-eye" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></g></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></g></symbol>
-  <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></g></symbol>
-  <symbol id="i-web" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="2.5" y="4" width="19" height="16" rx="3"/><path d="M2.5 9h19M6 6.5h.01M9 6.5h.01"/></g></symbol>
-  <symbol id="b-trophy" viewBox="0 0 24 24"><path fill="currentColor" d="M7 3h10v2h3a1 1 0 0 1 1 1v2a5 5 0 0 1-4.6 5A5 5 0 0 1 13 15.9V19h3v2H8v-2h3v-3.1A5 5 0 0 1 7.6 13 5 5 0 0 1 3 8V6a1 1 0 0 1 1-1h3zm10 4v4a3 3 0 0 0 2-3V7zM7 7H5v1a3 3 0 0 0 2 3z"/></symbol>
-  <symbol id="b-moto" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="16.5" r="3.5"/><circle cx="18.5" cy="16.5" r="3.5"/><path d="M5.5 16.5 9 10h5l3 6.5M14 10l-1-3h3"/></g></symbol>
-  <symbol id="b-cam" viewBox="0 0 24 24"><path fill="currentColor" d="M4 5h11a2 2 0 0 1 2 2v2.5l4-2.5v10l-4-2.5V17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2"/></symbol>
-  <symbol id="b-code" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
-  <symbol id="b-brick" viewBox="0 0 24 24"><path fill="currentColor" d="M5 6h4V4h2v2h2V4h2v2h4a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2"/></symbol>
-  <symbol id="i-heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 2.9 4.5 6.6 4.5c2.1 0 3.6 1.1 4.4 2.5.8-1.4 2.3-2.5 4.4-2.5 3.7 0 5.7 3.8 4.2 7.2C19.5 16.4 12 21 12 21"/></symbol>
-  <symbol id="i-share" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></g></symbol>
-  <symbol id="i-link" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/></g></symbol>
+  <symbol id="i-web" viewBox="0 0 24 24"><path fill="currentColor" d="M2 3h20v18H2zm2 6v10h16V9z" fill-rule="evenodd"/></symbol>
+  <symbol id="m-play" viewBox="0 0 20 20"><path d="M2 0 20 10 2 20z"/></symbol>
+  <symbol id="m-bars" viewBox="0 0 20 20"><path d="M0 8.5h5V20H0zM7.5 0h5v20h-5zM15 5h5v15h-5z"/></symbol>
+  <symbol id="m-dot" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10"/></symbol>
 </svg>
+<a class="skip" href="#stage">Skip to videos, music and streams</a>
 
-<canvas id="bg" aria-hidden="true"></canvas>
-<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
-<div class="grain" aria-hidden="true"></div>
-<div class="vignette" aria-hidden="true"></div>
+<header class="top">
+  <div class="bar"><a href="/">Nshinji Media</a><nav aria-label="Main"><a href="#about">About</a><a href="#find">Find me</a></nav></div>
+  <h1><span class="sr">nshinji</span>
+<svg class="word wide" viewBox="96 -1840 8643 1840" aria-hidden="true"><path class="ltr" d="M96 0H586V-1004L477 -1181H96ZM1048 0H1538V-588Q1538 -872 1415 -1031Q1292 -1191 1024 -1191Q709 -1191 518 -998Q327 -806 327 -655L565 -541Q565 -682 650 -773Q734 -863 847 -863Q948 -863 998 -804Q1048 -745 1048 -568ZM2532 9Q2862 9 3058 -79Q3253 -167 3253 -394Q3253 -583 3078 -655Q2903 -727 2648 -746Q2472 -763 2350 -772Q2228 -781 2228 -825Q2228 -858 2283 -874Q2337 -890 2449 -890Q2573 -890 2675 -850Q2777 -810 2814 -765L3222 -962Q3147 -1080 2941 -1136Q2735 -1192 2457 -1192Q2163 -1192 1957 -1106Q1751 -1019 1751 -825Q1751 -632 1913 -543Q2076 -453 2332 -433Q2517 -415 2646 -409Q2775 -404 2775 -362Q2775 -327 2708 -310Q2642 -294 2542 -294Q2395 -294 2289 -333Q2184 -372 2147 -422L1739 -222Q1822 -107 2041 -49Q2260 9 2532 9ZM3409 0H3900V-1570H3409ZM4372 0H4862V-597Q4862 -882 4739 -1036Q4616 -1191 4348 -1191Q4033 -1191 3842 -998Q3651 -806 3651 -655L3889 -541Q3889 -682 3974 -773Q4058 -863 4171 -863Q4272 -863 4322 -804Q4372 -745 4372 -568ZM5089 0H5581V-1181H5089ZM5797 0H6287V-1004L6178 -1181H5797ZM6749 0H7239V-588Q7239 -872 7116 -1031Q6993 -1191 6725 -1191Q6410 -1191 6219 -998Q6028 -806 6028 -655L6266 -541Q6266 -682 6351 -773Q6435 -863 6548 -863Q6649 -863 6699 -804Q6749 -745 6749 -568ZM7194 460Q7597 460 7804 339Q8012 218 8012 -142V-1181H7522V-128Q7522 37 7437 84Q7352 131 7194 131ZM8248 0H8740V-1181H8248Z"/><g data-go="watch"><rect class="hit" x="5043" y="-1840" width="584" height="1840"/><g class="mark watch"><path d="M5107 -1830L5606 -1564L5107 -1299Z"/></g></g><g data-go="listen"><rect class="hit" x="7474" y="-1840" width="584" height="1840"/><g class="mark listen"><rect x="7501" y="-1604" width="133" height="305"/><rect x="7700" y="-1830" width="133" height="531"/><rect x="7899" y="-1697" width="133" height="398"/></g></g><g data-go="live"><rect class="hit" x="8202" y="-1840" width="584" height="1840"/><g class="mark live"><circle cx="8494" cy="-1564" r="265"/></g></g></svg>
+<svg class="word tall" viewBox="20 -1663 4502 1663" aria-hidden="true"><path class="ltr" d="M20 0H377V-1029L285 -1198H20ZM443 0H799V-609Q799 -817 787 -1011Q776 -1206 576 -1206Q414 -1206 306 -1082Q199 -958 199 -752L375 -736Q375 -848 383 -897Q390 -945 413 -945Q435 -945 439 -899Q443 -853 443 -632ZM1248 8Q1460 8 1552 -77Q1643 -162 1643 -392Q1643 -559 1579 -640Q1515 -721 1394 -741Q1285 -764 1245 -771Q1204 -777 1204 -851Q1204 -897 1209 -923Q1214 -949 1237 -949Q1260 -949 1269 -907Q1278 -865 1281 -788L1639 -805Q1632 -1049 1539 -1128Q1446 -1207 1237 -1207Q1026 -1207 933 -1124Q841 -1041 841 -847Q841 -668 896 -581Q950 -494 1083 -470Q1197 -447 1239 -435Q1280 -423 1280 -353Q1280 -301 1274 -275Q1268 -249 1247 -249Q1221 -249 1212 -288Q1202 -326 1199 -413L840 -395Q848 -153 943 -72Q1038 8 1248 8ZM1680 0H2037V-1570H1680ZM2104 0H2459V-637Q2459 -845 2448 -1026Q2437 -1206 2237 -1206Q2075 -1206 1967 -1082Q1860 -958 1860 -752L2036 -736Q2036 -848 2044 -897Q2051 -945 2074 -945Q2096 -945 2100 -899Q2104 -853 2104 -632ZM2504 0H2866V-1198H2504ZM2912 0H3269V-1029L3177 -1198H2912ZM3335 0H3691V-609Q3691 -817 3679 -1011Q3668 -1206 3468 -1206Q3306 -1206 3198 -1082Q3091 -958 3091 -752L3267 -736Q3267 -848 3275 -897Q3282 -945 3305 -945Q3327 -945 3331 -899Q3335 -853 3335 -632ZM3650 460Q3871 460 3991 370Q4110 279 4110 -16V-1198H3753V12Q3753 125 3726 160Q3698 194 3650 194ZM4160 0H4522V-1198H4160Z"/><g data-go="watch"><rect class="hit" x="2483" y="-1663" width="405" height="1663"/><g class="mark watch"><path d="M2527 -1653L2873 -1469L2527 -1285Z"/></g></g><g data-go="listen"><rect class="hit" x="3727" y="-1663" width="405" height="1663"/><g class="mark listen"><rect x="3745" y="-1497" width="92" height="212"/><rect x="3883" y="-1653" width="92" height="368"/><rect x="4021" y="-1561" width="92" height="276"/></g></g><g data-go="live"><rect class="hit" x="4139" y="-1663" width="405" height="1663"/><g class="mark live"><circle cx="4341" cy="-1469" r="184"/></g></g></svg>
+  </h1>
+</header>
 
-<div class="gate" id="gate" role="button" tabindex="0" aria-label="Click to enter"><div><p>click to enter</p><small>nshinjimedia.co.uk</small></div></div>
+<main>
+<section class="stage" id="stage" aria-label="Watch, listen and live">
+  <div class="tabs" role="tablist" aria-label="Choose what to play">
+    <button role="tab" type="button" id="t-watch" aria-controls="p-watch" aria-selected="true"><svg aria-hidden="true"><use href="#m-play"/></svg>Watch</button>
+    <button role="tab" type="button" id="t-listen" aria-controls="p-listen" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="#m-bars"/></svg>Listen</button>
+    <button role="tab" type="button" id="t-live" aria-controls="p-live" aria-selected="false" tabindex="-1"><svg aria-hidden="true"><use href="#m-dot"/></svg>Live</button>
+  </div>
 
-<main class="stage">
-  <article class="card" id="card" aria-labelledby="name">
-    <div class="top-acts">
-      <button class="ib like" id="like" type="button" aria-pressed="false" aria-label="Like this page"><svg aria-hidden="true"><use href="#i-heart"/></svg><span class="n" id="likes">♥</span><span class="sync" aria-hidden="true"></span></button>
-      <button class="ib" id="share-btn" type="button" aria-expanded="false" aria-controls="share-pop" aria-label="Share"><svg aria-hidden="true"><use href="#i-share"/></svg></button>
+  <div id="p-watch" role="tabpanel" aria-labelledby="t-watch">
+    <div class="panel">
+      <div>
+        <h2 id="v-title">How to play OG Fortnite Chapter 2 Season 2 in 2026</h2>
+        <p>The latest gaming video on my YouTube channel.</p>
+        <a class="btn" href="https://www.youtube.com/channel/UCIa-bzHuoaBa6HxGaRTyA7g?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a>
+      </div>
+      <div class="media">
+        <div class="screen" id="v-screen"><button class="start" type="button" data-play="youtube"><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#m-play"/></svg><img id="v-img" alt="" src="https://i.ytimg.com/vi/WnypGtR4fjg/maxresdefault.jpg"><span class="cue"><svg aria-hidden="true"><use href="#m-play"/></svg>Play video</span></button></div>
+        <p class="note">Playing loads YouTube on this page. <a href="privacy.html">What that means</a></p>
+      </div>
     </div>
-    <div class="share-pop" id="share-pop" role="menu">
-      <button type="button" role="menuitem" data-copy="https://nshinjimedia.co.uk" data-msg="Link copied"><svg aria-hidden="true"><use href="#i-link"/></svg>Copy link</button>
-      <button type="button" role="menuitem" id="native-share" hidden><svg aria-hidden="true"><use href="#i-share"/></svg>Share…</button>
-      <a role="menuitem" href="https://www.youtube.com/@nshinjiiii?sub_confirmation=1" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-yt"/></svg>Subscribe on YouTube</a>
+    <div class="more" id="more" hidden><h3>More videos</h3><div class="row" id="row"></div></div>
+  </div>
+
+  <div id="p-listen" role="tabpanel" aria-labelledby="t-listen" hidden>
+    <div class="panel">
+      <div>
+        <h2>My music</h2>
+        <ol class="tracks">
+          <li>Hallow Eyes <span>1:44</span></li>
+          <li>No Heaven <span>1:51</span></li>
+          <li>Cold Skin <span>1:46</span></li>
+          <li>Dead Arcade <span>2:34</span></li>
+          <li>Pale Blue <span>1:53</span></li>
+          <li>Vessel <span>1:28</span></li>
+          <li>Ethnos <span>1:41</span></li>
+        </ol>
+        <a class="btn" href="https://open.spotify.com/artist/4XIPH29Bi4h2lUNxOZJpZv" target="_blank" rel="noopener">Open in Spotify</a>
+      </div>
+      <div class="media">
+        <div class="screen tall-screen"><button class="start" type="button" data-play="spotify"><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#m-bars"/></svg><span class="cue">Load the Spotify player</span></button></div>
+        <p class="note">The player comes from Spotify. <a href="privacy.html">What that means</a></p>
+      </div>
     </div>
+  </div>
 
-    <div class="head">
-      <div class="avatar" aria-hidden="true"><span class="ring"></span><svg viewBox="0 0 64 64"><path d="M15 54V12h9l16 25V12h9v42h-9L24 29v25z" fill="#fff"/></svg></div>
-      <h1 class="bricks" id="name" aria-label="nshinji"><span style="--i:0">N</span><span style="--i:1">S</span><span style="--i:2">H</span><span style="--i:3">I</span><span style="--i:4">N</span><span style="--i:5">J</span><span style="--i:6">I</span></h1>
-      <p class="handle">nshinji</p>
-      <ul class="badges" aria-label="Badges">
-        <li class="badge has-tip" tabindex="0"><svg aria-hidden="true"><use href="#b-trophy"/></svg><span class="tip">Top 250 · Warzone Ranked 2025</span></li>
-        <li class="badge has-tip" tabindex="0"><svg aria-hidden="true"><use href="#b-moto"/></svg><span class="tip">Former Top 14 · Trials Rising</span></li>
-        <li class="badge has-tip" tabindex="0"><svg aria-hidden="true"><use href="#b-cam"/></svg><span class="tip">Content creator · 100k+ views</span></li>
-        <li class="badge has-tip" tabindex="0"><svg aria-hidden="true"><use href="#b-brick"/></svg><span class="tip">Roblox developer</span></li>
-        <li class="badge has-tip" tabindex="0"><svg aria-hidden="true"><use href="#b-code"/></svg><span class="tip">Web developer</span></li>
-      </ul>
-      <p class="typed" aria-live="off"><span id="typed"></span><span class="cur" aria-hidden="true"></span></p>
-      <p class="sr">Gaming, music and streams. OG Fortnite, Roblox and Blox Fruits videos.</p>
-      <div class="meta"><span><svg aria-hidden="true"><use href="#i-pin"/></svg>Wales, UK</span><span id="views-wrap" hidden><svg aria-hidden="true"><use href="#i-eye"/></svg><b id="views" style="font-weight:500">0</b> views</span></div>
+  <div id="p-live" role="tabpanel" aria-labelledby="t-live" hidden>
+    <div class="panel">
+      <div>
+        <h2>Streaming on Twitch</h2>
+        <p class="big">I try to speedrun games, finish the ones I start and laugh when it all goes wrong.</p>
+        <p>Follow and Twitch will tell you when I go live.</p>
+        <a class="btn" href="https://www.twitch.tv/nshinjii" target="_blank" rel="noopener">Follow on Twitch</a>
+      </div>
+      <div class="media">
+        <div class="screen"><button class="start" type="button" data-play="twitch"><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#m-dot"/></svg><span class="cue">Load the stream</span></button></div>
+        <p class="note">The player comes from Twitch. If I'm offline, it says so. <a href="privacy.html">What that means</a></p>
+      </div>
     </div>
+  </div>
+</section>
 
-    <nav class="socials" aria-label="Socials">
-      <a class="soc has-tip" style="--b:#ff0033" href="https://www.youtube.com/@nshinjiiii" target="_blank" rel="noopener" aria-label="YouTube"><svg aria-hidden="true"><use href="#i-yt"/></svg><span class="tip">YouTube</span></a>
-      <a class="soc has-tip" style="--b:#25f4ee" href="https://www.tiktok.com/@nshinjii" target="_blank" rel="noopener" aria-label="TikTok"><svg aria-hidden="true"><use href="#i-tt"/></svg><span class="tip">TikTok</span></a>
-      <a class="soc has-tip" style="--b:#ff3d8b" href="https://www.instagram.com/colexwhynot" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-ig"/></svg><span class="tip">Instagram</span></a>
-      <a class="soc has-tip" style="--b:#9146ff" href="https://www.twitch.tv/nshinjii" target="_blank" rel="noopener" aria-label="Twitch"><svg aria-hidden="true"><use href="#i-twitch"/></svg><span class="tip">Twitch</span></a>
-      <a class="soc has-tip" style="--b:#1ed760" href="https://open.spotify.com/artist/4XIPH29Bi4h2lUNxOZJpZv" target="_blank" rel="noopener" aria-label="Spotify"><svg aria-hidden="true"><use href="#i-spot"/></svg><span class="tip">Spotify</span></a>
-      <a class="soc has-tip" style="--b:#fffc00" href="https://www.snapchat.com/add/akenpachhhi" target="_blank" rel="noopener" aria-label="Snapchat"><svg aria-hidden="true"><use href="#i-snap"/></svg><span class="tip">Snapchat</span></a>
-      <button class="soc has-tip" style="--b:#5865f2" type="button" data-copy="e9vg" data-msg="Discord username e9vg copied" aria-label="Copy Discord username e9vg"><svg aria-hidden="true"><use href="#i-dc"/></svg><span class="tip">Discord: e9vg</span></button>
-    </nav>
+<section class="about" id="about">
+  <h2>I play games, make music and go live from Wales.</h2>
+  <ul class="facts">
+    <li><b>Top 250</b>Warzone Ranked, 2025</li>
+    <li><b>Former top 14</b>Trials Rising</li>
+    <li><b>Game maker</b>Building my own games on Roblox</li>
+    <li><b>Web developer</b>I build websites at <a href="https://byco.dev" target="_blank" rel="noopener">byco.dev</a></li>
+  </ul>
+</section>
 
-    <div class="tabs" role="tablist" aria-label="Sections">
-      <span class="pill" aria-hidden="true"></span>
-      <button role="tab" id="t-links" aria-controls="p-links" aria-selected="true" data-i="0" type="button">Links</button>
-      <button role="tab" id="t-videos" aria-controls="p-videos" aria-selected="false" tabindex="-1" data-i="1" type="button">Videos</button>
-      <button role="tab" id="t-shorts" aria-controls="p-shorts" aria-selected="false" tabindex="-1" data-i="2" type="button">Shorts</button>
-    </div>
+<section class="find" id="find">
+  <h2>Find me</h2>
+  <ul class="links">
+    <li><a href="https://www.youtube.com/channel/UCIa-bzHuoaBa6HxGaRTyA7g" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-yt"/></svg><span><b>YouTube</b><small>Videos and Shorts</small></span></a></li>
+    <li><a href="https://www.twitch.tv/nshinjii" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-twitch"/></svg><span><b>Twitch</b><small>nshinjii</small></span></a></li>
+    <li><a href="https://www.tiktok.com/@nshinjii" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-tt"/></svg><span><b>TikTok</b><small>@nshinjii</small></span></a></li>
+    <li><a href="https://www.instagram.com/colexwhynot" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg><span><b>Instagram</b><small>@colexwhynot</small></span></a></li>
+    <li><a href="https://open.spotify.com/artist/4XIPH29Bi4h2lUNxOZJpZv" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-spot"/></svg><span><b>Spotify</b><small>nshinji</small></span></a></li>
+    <li><a href="https://www.snapchat.com/add/akenpachhhi" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-snap"/></svg><span><b>Snapchat</b><small>akenpachhhi</small></span></a></li>
+    <li><button type="button" data-copy="e9vg" data-msg="Discord name copied"><svg aria-hidden="true"><use href="#i-dc"/></svg><span><b>Discord</b><small>Copy my username, e9vg</small></span></button></li>
+    <li><a href="https://byco.dev" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-web"/></svg><span><b>Byco</b><small>Websites I build</small></span></a></li>
+  </ul>
+</section>
 
-    <div class="panes">
-      <section class="pane" id="p-links" role="tabpanel" aria-labelledby="t-links">
-        <div class="links">
-          <button class="lk" id="lk-video" type="button" style="--n:0" hidden>
-            <span class="th"><img id="v-thumb" alt="" decoding="async"><span class="play" aria-hidden="true"><i></i></span></span>
-            <span class="tx"><small>Latest video</small><b id="v-title"></b></span>
-            <svg class="go" aria-hidden="true"><use href="#i-arr"/></svg>
-          </button>
-          <button class="lk" id="lk-short" type="button" style="--n:1" hidden>
-            <span class="th v"><img id="s-thumb" alt="" decoding="async"></span>
-            <span class="tx"><small>Latest Short</small><b id="s-title"></b></span>
-            <svg class="go" aria-hidden="true"><use href="#i-arr"/></svg>
-          </button>
-          <a class="lk" style="--n:2" href="https://www.twitch.tv/nshinjii" target="_blank" rel="noopener">
-            <span class="ic"><svg aria-hidden="true"><use href="#i-twitch"/></svg></span>
-            <span class="tx"><small>Twitch</small><b>Catch me live at twitch.tv/nshinjii</b></span>
-            <svg class="go" aria-hidden="true"><use href="#i-arr"/></svg>
-          </a>
-          <button class="lk" style="--n:3" type="button" data-copy="NSHINJI" data-msg="Code NSHINJI copied">
-            <span class="ic"><svg aria-hidden="true"><use href="#i-copy"/></svg></span>
-            <span class="tx"><small>Dubby.gg · 10% off</small><b>Use code <code>NSHINJI</code> at checkout</b></span>
-            <svg class="go" aria-hidden="true"><use href="#i-copy"/></svg>
-          </button>
-          <a class="lk" style="--n:4" href="https://byco.dev" target="_blank" rel="noopener">
-            <span class="ic"><svg aria-hidden="true"><use href="#i-web"/></svg></span>
-            <span class="tx"><small>Need a website?</small><b>I build them. byco.dev</b></span>
-            <svg class="go" aria-hidden="true"><use href="#i-arr"/></svg>
-          </a>
-        </div>
-      </section>
-
-      <section class="pane" id="p-videos" role="tabpanel" aria-labelledby="t-videos" hidden>
-        <div class="vgrid" id="vgrid"></div>
-        <p class="empty" id="v-empty" hidden>New videos coming soon.</p>
-        <a class="more-btn" href="https://www.youtube.com/@nshinjiiii/videos" target="_blank" rel="noopener">All videos on YouTube <svg aria-hidden="true"><use href="#i-arr"/></svg></a>
-      </section>
-
-      <section class="pane" id="p-shorts" role="tabpanel" aria-labelledby="t-shorts" hidden>
-        <div class="strip" id="strip"><div class="track" id="track"></div></div>
-        <p class="hint" id="s-hint">Drag to scroll</p>
-        <p class="empty" id="s-empty" hidden>New Shorts coming soon.</p>
-        <a class="more-btn" href="https://www.youtube.com/@nshinjiiii/shorts" target="_blank" rel="noopener">All Shorts on YouTube <svg aria-hidden="true"><use href="#i-arr"/></svg></a>
-      </section>
-    </div>
-
-    <p class="foot">© <span id="yr">2026</span> nshinji media</p>
-  </article>
+<section class="code">
+  <div><h2>10% off at Dubby</h2><p>Use code NSHINJI at the <a href="https://www.dubby.gg/" target="_blank" rel="noopener">dubby.gg</a> checkout.</p></div>
+  <button class="btn" type="button" data-copy="NSHINJI" data-msg="Code NSHINJI copied">Copy code</button>
+</section>
 </main>
+
+<footer class="foot"><span>© <span id="yr">2026</span> Nshinji Media</span><nav aria-label="Footer"><a href="privacy.html">Privacy</a></nav></footer>
 <div class="toast" id="toast" role="status"></div>
 
 <script>
 // Starting archive for the hourly GitHub workflow (keep this line's shape: uploads list, then videoFilter).
-let uploads=[{"id":"WnypGtR4fjg","title":"How To Play OG Fortnite Chapter 2 Season 2 in 2026 | Project Stellar Tutorial","date":"","type":"Videos"},{"date":"","id":"mI5DrcDWg5c","title":"Bivol Got BANNED From Blox Fruits?! 💀 #BloxFruits #shorts","type":"Shorts"},{"date":"","id":"9AlMwf4K9ww","title":"THIS STEAL A EGG WIFI GLITCH IS BROKEN 💀🥚 #shorts","type":"Shorts"},{"date":"","id":"OHzf1_grFHQ","title":"COMBAT V2 Has Finally Been Revealed! 😳 #shorts","type":"Shorts"},{"date":"","id":"_S6grA5vhoQ","title":"😱 SECRET Sewer Quest in Fountain City! Blox Fruits","type":"Shorts"},{"date":"","id":"81vtZXNPZO0","title":"INSANE Blox Fruits XP GLITCH 😱 Level Up FAST!","type":"Shorts"},{"date":"","id":"PCMz1Vx7j4Y","title":"The NEW Blox Fruits trailer is actually insane 😭🔥","type":"Shorts"}],videoFilter='All';
-(()=>{
+let uploads=[{"id":"WnypGtR4fjg","title":"How To Play OG Fortnite Chapter 2 Season 2 in 2026 | Project Stellar Tutorial","date":"2026-09-29T23:53:31+00:00","type":"Videos"}],videoFilter='All';
+{
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
-const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const FINE=matchMedia('(hover:hover) and (pointer:fine)').matches;
-const CHANNEL='UCIa-bzHuoaBa6HxGaRTyA7g', API='https://abacus.jasoncameron.dev';
 $('#yr').textContent=new Date().getFullYear();
+document.body.classList.add('ready'); setTimeout(()=>document.body.classList.remove('ready'),1500);
 
-/* toast (moves with transform, not left/top) */
-const toast=$('#toast'); let tt;
-function say(m){ toast.textContent=m; toast.classList.add('on'); clearTimeout(tt); tt=setTimeout(()=>toast.classList.remove('on'),1800); }
-
-/* typewriter */
-const typed=$('#typed');
-const LINES=['gaming · music · streams','og fortnite, roblox & blox fruits','top 250 warzone ranked (2025)','building roblox games','i make websites too → byco.dev'];
-function startTyping(){
-  if(RM){ typed.textContent=LINES[0]; return; }
-  let li=0,ci=0,del=false;
-  (function tick(){
-    const line=LINES[li]; typed.textContent=line.slice(0,ci);
-    if(!del&&ci<line.length){ ci++; return setTimeout(tick,55+Math.random()*50); }
-    if(!del){ del=true; return setTimeout(tick,1800); }
-    if(ci>0){ ci--; return setTimeout(tick,28); }
-    del=false; li=(li+1)%LINES.length; setTimeout(tick,350);
-  })();
+/* Tabs. The dots in the wordmark open the same three. */
+const NAMES=['watch','listen','live'];
+function open(name,focus){
+  for(const n of NAMES){
+    const on=n===name, tab=$('#t-'+n), panel=$('#p-'+n);
+    tab.setAttribute('aria-selected',on); tab.tabIndex=on?0:-1; panel.hidden=!on;
+    document.body.classList.toggle('is-'+n,on);
+    if(!on) stop(panel);
+    if(on&&focus) tab.focus({preventScroll:true});
+  }
 }
-
-/* click to enter */
-const gate=$('#gate'); let entered=false;
-function enter(){ if(entered) return; entered=true; gate.classList.add('gone'); document.body.classList.add('entered'); startTyping(); setTimeout(()=>gate.remove(),800); }
-gate.addEventListener('click',enter);
-gate.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); enter(); } });
-
-/* tooltips: first one waits, the next ones show straight away */
-let tipOpen=0, tipTimer, tipClose;
-$$('.has-tip').forEach(el=>{
-  const show=()=>{ clearTimeout(tipTimer); clearTimeout(tipClose); const d=(performance.now()-tipOpen<300)?0:450; tipTimer=setTimeout(()=>{ $$('.has-tip.show').forEach(x=>x!==el&&x.classList.remove('show')); el.classList.add('show'); },d); };
-  const hide=()=>{ clearTimeout(tipTimer); el.classList.remove('show'); tipOpen=performance.now(); };
-  el.addEventListener('pointerenter',e=>{ if(e.pointerType==='mouse') show(); });
-  el.addEventListener('pointerleave',hide);
-  el.addEventListener('focus',()=>{ el.classList.add('show'); });
-  el.addEventListener('blur',hide);
-  if(el.classList.contains('badge')) el.addEventListener('click',()=>{ el.classList.add('show'); clearTimeout(tipClose); tipClose=setTimeout(()=>el.classList.remove('show'),1600); });
+NAMES.forEach(n=>$('#t-'+n).addEventListener('click',()=>open(n)));
+$$('[data-go]').forEach(g=>g.addEventListener('click',()=>open(g.dataset.go)));
+$('.tabs').addEventListener('keydown',e=>{
+  const cur=NAMES.findIndex(n=>$('#t-'+n).tabIndex===0);
+  const to={ArrowRight:(cur+1)%3,ArrowLeft:(cur+2)%3,Home:0,End:2}[e.key];
+  if(to===undefined) return;
+  e.preventDefault(); open(NAMES[to],true);
 });
 
-/* copy buttons */
-document.addEventListener('click',async e=>{
-  const b=e.target.closest('[data-copy]'); if(!b) return;
-  try{ await navigator.clipboard.writeText(b.dataset.copy); say(b.dataset.msg); }catch(_){ say(b.dataset.copy); }
-  closeShare();
-});
-
-/* share menu grows out of its button */
-const sBtn=$('#share-btn'), pop=$('#share-pop');
-function closeShare(){ pop.classList.remove('on'); sBtn.setAttribute('aria-expanded','false'); }
-sBtn.addEventListener('click',e=>{ e.stopPropagation(); const on=!pop.classList.contains('on'); pop.classList.toggle('on',on); sBtn.setAttribute('aria-expanded',String(on)); });
-document.addEventListener('click',e=>{ if(!pop.contains(e.target)&&e.target!==sBtn) closeShare(); });
-document.addEventListener('keydown',e=>{ if(e.key==='Escape') closeShare(); });
-if(navigator.share){ const ns=$('#native-share'); ns.hidden=false; ns.addEventListener('click',()=>{ navigator.share({title:'nshinji',url:'https://nshinjimedia.co.uk'}).catch(()=>{}); closeShare(); }); }
-
-/* like: count goes up straight away, then syncs */
-const like=$('#like'), likesEl=$('#likes');
-let liked=false; try{ liked=localStorage.getItem('nshinji-liked')==='1'; }catch(_){}
-if(liked) like.setAttribute('aria-pressed','true');
-let likeCount=null;
-const showLikes=()=>{ if(likeCount!==null) likesEl.textContent=likeCount.toLocaleString('en-GB'); };
-fetch(API+'/get/nshinjimedia/likes').then(r=>r.ok?r.json():null).then(d=>{ likeCount=d&&typeof d.value==='number'?d.value:0; showLikes(); }).catch(()=>{});
-like.addEventListener('click',()=>{
-  if(liked){ say('Already liked. Thank you!'); return; }
-  liked=true; like.setAttribute('aria-pressed','true'); like.setAttribute('aria-label','Liked');
-  likeCount=(likeCount||0)+1; showLikes();
-  like.classList.remove('syncing'); void like.offsetWidth; like.classList.add('syncing');
-  try{ localStorage.setItem('nshinji-liked','1'); }catch(_){}
-  fetch(API+'/hit/nshinjimedia/likes').then(r=>r.ok?r.json():null).then(d=>{ if(d&&typeof d.value==='number'){ likeCount=d.value; showLikes(); } }).catch(()=>{});
-});
-
-/* tabs: panes slide the way you're going */
-const tabs=$$('.tabs [role=tab]'), tabWrap=$('.tabs'), panesWrap=$('.panes');
-let cur=0, busy=null;
-function select(i,focus){
-  if(i===cur) return;
-  const dir=i>cur?1:-1, outP=$('#'+tabs[cur].getAttribute('aria-controls')), inP=$('#'+tabs[i].getAttribute('aria-controls'));
-  tabs.forEach((t,k)=>{ t.setAttribute('aria-selected',String(k===i)); t.tabIndex=k===i?0:-1; });
-  tabWrap.style.setProperty('--t',i); if(focus) tabs[i].focus();
-  if(busy){ busy(); }
-  cur=i;
-  if(RM){ outP.hidden=true; inP.hidden=false; return; }
-  panesWrap.style.height=outP.offsetHeight+'px';
-  inP.hidden=false; inP.classList.add(dir>0?'from-right':'from-left');
-  outP.setAttribute('data-out','');
-  const h=inP.offsetHeight; panesWrap.style.transition='height 350ms cubic-bezier(0.77,0,0.175,1)';
-  requestAnimationFrame(()=>{ panesWrap.style.height=h+'px'; inP.classList.remove('from-right','from-left'); outP.classList.add(dir>0?'from-left':'from-right'); });
-  const done=()=>{ outP.hidden=true; outP.removeAttribute('data-out'); outP.classList.remove('from-left','from-right'); panesWrap.style.height=''; panesWrap.style.transition=''; busy=null; clearTimeout(t); };
-  const t=setTimeout(done,380); busy=done;
-  if(i===2) measureStrip();
+/* Players load only when someone presses play. Changing tab stops them. */
+let current=uploads[0];
+const PLAYERS={
+  youtube:()=>['YouTube video player',`https://www.youtube-nocookie.com/embed/${current.id}?autoplay=1&rel=0&playsinline=1`],
+  spotify:()=>['Spotify player','https://open.spotify.com/embed/artist/4XIPH29Bi4h2lUNxOZJpZv?theme=0'],
+  twitch:()=>['Twitch player',`https://player.twitch.tv/?channel=nshinjii&parent=${location.hostname}`]
+};
+function play(btn){
+  const [title,src]=PLAYERS[btn.dataset.play](), f=document.createElement('iframe');
+  f.title=title; f.src=src; f.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';
+  btn.hidden=true; btn.parentNode.append(f); f.focus();
 }
-tabs.forEach((t,i)=>t.addEventListener('click',()=>select(i)));
-tabWrap.addEventListener('keydown',e=>{ const k={ArrowRight:1,ArrowLeft:-1}[e.key]; if(!k) return; e.preventDefault(); select((cur+k+3)%3,true); });
+function stop(root){ root.querySelectorAll('iframe').forEach(f=>f.remove()); root.querySelectorAll('.start').forEach(b=>b.hidden=false); }
+$$('.start').forEach(b=>b.addEventListener('click',()=>play(b)));
 
-/* videos: skip anything without a real thumbnail (private, removed, or YouTube's grey placeholder) */
-const valid=v=>v&&typeof v.id==='string'&&/^[\w-]{11}$/.test(v.id)&&typeof v.title==='string';
-const byDate=l=>l.slice().sort((a,b)=>(b.date||'').localeCompare(a.date||''));
-const thumbOK=new Map();
-function checkThumb(id){
-  if(thumbOK.has(id)) return thumbOK.get(id);
-  const p=new Promise(res=>{ const im=new Image(); im.onload=()=>res(im.naturalWidth>120); im.onerror=()=>res(false); im.src='https://i.ytimg.com/vi/'+id+'/mqdefault.jpg'; setTimeout(()=>res(false),8000); });
-  thumbOK.set(id,p); return p;
+/* Uploads. The channel also carries Byco's web design videos, so those are left out here,
+   along with anything YouTube has no thumbnail for (private or deleted). */
+const BYCO=/\b(web ?sites?|web ?design|byco)\b/i;
+const usable=v=>v&&/^[\w-]{11}$/.test(v.id)&&typeof v.title==='string'&&!BYCO.test(v.title);
+const thumb=(id,size)=>`https://i.ytimg.com/vi/${id}/${size}.jpg`;
+const exists=id=>new Promise(res=>{ const im=new Image(); im.onload=()=>res(im.naturalWidth>120); im.onerror=()=>res(false); im.src=thumb(id,'mqdefault'); setTimeout(()=>res(false),8000); });
+const tidy=t=>t.replace(/\s*[|]\s.*$/,'').replace(/#\w+/g,'').replace(/\p{Extended_Pictographic}\uFE0F?/gu,'').replace(/\s+/g,' ').trim()||t;
+function feature(v){
+  current=v; stop($('#p-watch'));
+  $('#v-title').textContent=tidy(v.title);
+  const im=$('#v-img'); im.onload=()=>{ if(im.naturalWidth<=120) im.src=thumb(v.id,'mqdefault'); };
+  im.hidden=false;
+  im.onerror=()=>{ im.onerror=()=>{ im.hidden=true; }; im.src=thumb(v.id,'mqdefault'); };
+  im.src=thumb(v.id,'maxresdefault');
 }
-async function good(list,max){ const out=[]; for(const v of list){ if(out.length>=max) break; if(await checkThumb(v.id)) out.push(v); } return out; }
-const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-let renderId=0;
+feature(current);
 async function show(list){
-  const my=++renderId;
-  const vids=list.filter(v=>v.type!=='Shorts'), shorts=list.filter(v=>v.type==='Shorts');
-  const [gv,gs]=await Promise.all([good(vids,6),good(shorts,10)]);
-  if(my!==renderId) return;
-  const lv=$('#lk-video'), ls=$('#lk-short');
-  if(gv[0]){ lv.hidden=false; lv.dataset.id=gv[0].id; lv.dataset.kind='v'; $('#v-thumb').src='https://i.ytimg.com/vi/'+gv[0].id+'/mqdefault.jpg'; $('#v-title').textContent=gv[0].title; } else lv.hidden=true;
-  if(gs[0]){ ls.hidden=false; ls.dataset.id=gs[0].id; ls.dataset.kind='s'; $('#s-thumb').src='https://i.ytimg.com/vi/'+gs[0].id+'/hqdefault.jpg'; $('#s-title').textContent=gs[0].title; } else ls.hidden=true;
-  $('#vgrid').innerHTML=gv.map(v=>`<button class="vid" type="button" data-id="${v.id}" data-kind="v"><span class="th"><img src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="play" aria-hidden="true"><i></i></span></span><b>${esc(v.title)}</b></button>`).join('');
-  $('#v-empty').hidden=gv.length>0;
-  $('#track').innerHTML=gs.map(v=>`<button class="sh" type="button" data-id="${v.id}" data-kind="s"><span class="th"><img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><b>${esc(v.title)}</b></button>`).join('');
-  $('#s-empty').hidden=gs.length>0; $('#strip').hidden=!gs.length; $('#s-hint').hidden=gs.length<3;
-  measureStrip();
+  const wanted=list.filter(usable).sort((a,b)=>(b.date||'').localeCompare(a.date||'')).slice(0,30);
+  const ok=await Promise.all(wanted.map(v=>exists(v.id)));
+  const live=wanted.filter((v,i)=>ok[i]);
+  if(!live.length) return;
+  const first=live.find(v=>v.type!=='Shorts')||live[0];
+  if(first.id!==current.id) feature(first);
+  const rest=live.filter(v=>v!==first).slice(0,8);
+  $('#more').hidden=!rest.length;
+  $('#row').replaceChildren(...rest.map(v=>{
+    const b=document.createElement('button'), im=document.createElement('img'), t=document.createElement('b');
+    b.type='button'; im.src=thumb(v.id,'mqdefault'); im.alt=''; im.loading='lazy'; t.textContent=tidy(v.title);
+    b.append(im,t); b.addEventListener('click',()=>{ feature(v); play($('[data-play=youtube]')); $('#v-screen').scrollIntoView({block:'center'}); });
+    return b;
+  }));
 }
-show(byDate(uploads.filter(valid)));
-fetch('./content.json?t='+Math.floor(Date.now()/300000),{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>{
-  if(d&&d.channelId===CHANNEL&&Array.isArray(d.videos)){ const l=d.videos.filter(valid); if(l.length) show(byDate(l)); }
-}).catch(()=>{});
+fetch('content.json?t='+Math.floor(Date.now()/300000)).then(r=>r.ok?r.json():null).then(d=>{ if(d&&Array.isArray(d.videos)) show(d.videos); }).catch(()=>{});
 
-/* shorts strip: drag, with rubber-band resistance past the ends */
-const strip=$('#strip'), track=$('#track');
-let x=0, min=0, startX=0, startPos=0, dragging=false, moved=false, vel=0, lastX=0, lastT=0, anim;
-function measureStrip(){ requestAnimationFrame(()=>{ min=Math.min(0,strip.clientWidth-parseFloat(getComputedStyle(strip).paddingLeft)*2-track.scrollWidth); x=Math.max(min,Math.min(0,x)); track.style.transform=`translateX(${x}px)`; }); }
-const rubber=(over)=>{ const o=Math.max(0,over-12); return 64*(o/(o+150)); };
-function place(raw){ let v=raw; if(raw>0) v=rubber(raw); else if(raw<min) v=min-rubber(min-raw); track.style.transform=`translateX(${v}px)`; return v; }
-strip.addEventListener('pointerdown',e=>{
-  if(e.pointerType!=='mouse'&&e.pointerType!=='pen'&&e.pointerType!=='touch') return;
-  cancelAnimationFrame(anim); dragging=true; moved=false; startX=lastX=e.clientX; startPos=x; lastT=performance.now(); vel=0;
-});
-addEventListener('pointermove',e=>{
-  if(!dragging) return; const dx=e.clientX-startX;
-  if(!moved&&Math.abs(dx)>6){ moved=true; strip.classList.add('drag'); try{ strip.setPointerCapture(e.pointerId); }catch(_){} }
-  if(!moved) return;
-  const now=performance.now(); vel=(e.clientX-lastX)/Math.max(1,now-lastT); lastX=e.clientX; lastT=now;
-  place(startPos+dx);
-});
-function release(e){
-  if(!dragging) return; dragging=false; strip.classList.remove('drag');
-  if(!moved) return;
-  let target=startPos+(e.clientX-startX);
-  if(RM){ x=Math.max(min,Math.min(0,target)); track.style.transform=`translateX(${x}px)`; return; }
-  // spring back with the drag's own speed
-  let pos=place(target), v=vel*16, k=0.12, d=0.78;
-  (function step(){
-    const goal=Math.max(min,Math.min(0,pos));
-    if(pos>0||pos<min){ v+= (goal-pos)*k; v*=d; } else { v*=0.94; }
-    pos+=v;
-    if(Math.abs(v)<0.1&&pos<=0&&pos>=min){ x=pos; track.style.transform=`translateX(${x}px)`; return; }
-    track.style.transform=`translateX(${pos}px)`; x=pos; anim=requestAnimationFrame(step);
-  })();
+/* Copy buttons */
+let timer;
+const toast=$('#toast');
+$$('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{
+  let msg=b.dataset.msg;
+  try{ await navigator.clipboard.writeText(b.dataset.copy); }catch(_){ msg='Copy this: '+b.dataset.copy; }
+  toast.textContent=msg; toast.classList.add('on'); clearTimeout(timer); timer=setTimeout(()=>toast.classList.remove('on'),2200);
+}));
 }
-addEventListener('pointerup',release); addEventListener('pointercancel',release);
-strip.addEventListener('click',e=>{ if(moved){ e.preventDefault(); e.stopPropagation(); moved=false; } },true);
-strip.addEventListener('wheel',e=>{ if(Math.abs(e.deltaX)<Math.abs(e.deltaY)&&!e.shiftKey) return; e.preventDefault(); x=Math.max(min,Math.min(0,x-(e.deltaX||e.deltaY))); track.style.transform=`translateX(${x}px)`; },{passive:false});
-addEventListener('resize',measureStrip);
-
-/* player: the thumbnail grows into the video */
-let lastBtn=null;
-document.addEventListener('click',e=>{
-  const b=e.target.closest('[data-id][data-kind]'); if(!b||!b.dataset.id) return;
-  openPlayer(b);
-});
-function openPlayer(b){
-  lastBtn=b; const id=b.dataset.id, short=b.dataset.kind==='s', img=b.querySelector('img');
-  const p=document.createElement('div'); p.className='player'+(short?' short':''); p.setAttribute('role','dialog'); p.setAttribute('aria-modal','true'); p.setAttribute('aria-label','Video player');
-  const src=img?img.src:'';
-  p.innerHTML=`<div class="frame"><img src="${src}" alt=""></div><button class="x" type="button" aria-label="Close">×</button><a class="yt" href="https://www.youtube.com/${short?'shorts/':'watch?v='}${id}" target="_blank" rel="noopener">Open on YouTube</a>`;
-  const close=()=>{ const go=()=>{ p.remove(); if(img) img.style.viewTransitionName=''; }; if(document.startViewTransition&&!RM){ if(img) img.style.viewTransitionName='vid'; p.querySelector('.frame').style.viewTransitionName='none'; document.startViewTransition(go).finished.finally(()=>{ if(img) img.style.viewTransitionName=''; lastBtn&&lastBtn.focus(); }); } else { go(); lastBtn&&lastBtn.focus(); } document.removeEventListener('keydown',esc2); };
-  const esc2=ev=>{ if(ev.key==='Escape') close(); };
-  p.addEventListener('click',ev=>{ if(ev.target===p||ev.target.closest('.x')) close(); });
-  document.addEventListener('keydown',esc2);
-  const mount=()=>{ document.body.appendChild(p); if(img) img.style.viewTransitionName=''; };
-  if(document.startViewTransition&&!RM&&img){ img.style.viewTransitionName='vid'; document.startViewTransition(mount); } else mount();
-  setTimeout(()=>{ const f=document.createElement('iframe'); f.src=`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1`; f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen=true; f.title='YouTube video'; p.querySelector('.frame').appendChild(f); p.querySelector('.x').focus(); },RM?0:440);
-}
-
-/* view counter */
-fetch(API+'/hit/nshinjimedia/views').then(r=>r.ok?r.json():null).then(d=>{
-  if(!d||typeof d.value!=='number') return;
-  const el=$('#views'); $('#views-wrap').hidden=false;
-  if(RM){ el.textContent=d.value.toLocaleString('en-GB'); return; }
-  const t0=performance.now(), end=d.value;
-  (function f(t){ const p=Math.min(1,(t-t0)/1200); el.textContent=Math.round(end*(1-Math.pow(1-p,3))).toLocaleString('en-GB'); if(p<1) requestAnimationFrame(f); })(t0);
-}).catch(()=>{});
-
-/* card tilt + cursor sparkles (mouse only) */
-const card=$('#card');
-if(!RM&&FINE){
-  let last=0;
-  addEventListener('pointermove',e=>{
-    if(dragging) return;
-    const r=card.getBoundingClientRect(), px=(e.clientX-r.left)/r.width-.5, py=(e.clientY-r.top)/r.height-.5;
-    card.style.setProperty('--ry',(px*6).toFixed(2)+'deg'); card.style.setProperty('--rx',(-py*6).toFixed(2)+'deg');
-    const now=performance.now(); if(now-last<40) return; last=now;
-    const s=document.createElement('span'); s.className='spark'; s.style.left=e.clientX-3+'px'; s.style.top=e.clientY-3+'px'; document.body.appendChild(s); setTimeout(()=>s.remove(),700);
-  },{passive:true});
-  document.addEventListener('pointerleave',()=>{ card.style.setProperty('--ry','0deg'); card.style.setProperty('--rx','0deg'); });
-}
-
-/* floating particles */
-const cv=$('#bg'), cx=cv.getContext('2d'); let W,H,P=[];
-function size(){ const d=Math.min(devicePixelRatio||1,2); W=cv.width=innerWidth*d; H=cv.height=innerHeight*d; const n=Math.min(90,Math.round(innerWidth*innerHeight/16000)); P=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,r:(Math.random()*1.6+.4)*d,vy:-(Math.random()*.25+.05)*d,vx:(Math.random()-.5)*.15*d,a:Math.random()*.6+.2})); }
-function draw(){ cx.clearRect(0,0,W,H); for(const p of P){ p.x+=p.vx; p.y+=p.vy; if(p.y<-5){p.y=H+5;p.x=Math.random()*W;} cx.beginPath(); cx.arc(p.x,p.y,p.r,0,6.283); cx.fillStyle=`rgba(177,140,255,${p.a})`; cx.shadowColor='#8b5cf6'; cx.shadowBlur=8; cx.fill(); } if(!RM) requestAnimationFrame(draw); }
-size(); draw(); addEventListener('resize',size);
-
-gate.focus({preventScroll:true});
-if(RM) enter();
-})();
 </script>
 </body>
 </html>
