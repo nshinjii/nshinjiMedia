@@ -4,13 +4,13 @@ Gaming, music and streaming site for Nshinji, published at https://nshinjimedia.
 
 ## Website
 
-`index.html` is the whole home page, with its script. Styles are in `assets/site.css`, and the fonts (Anybody and Schibsted Grotesk, both open source) are served from `assets/`.
+`index.html` is the whole home page, with its script. Styles are in `assets/site.css`. The font is Gabarito (open source), served from `assets/`.
 
-- The name stands on a black stage. The dots of the i, j and i are a play button, sound bars and a live dot, and they open the same Watch, Listen and Live tabs as the buttons below.
-- **Watch** shows the newest long video from YouTube channel `UCIa-bzHuoaBa6HxGaRTyA7g`, or the newest Short if there are no long ones. Other uploads go in a row underneath.
+- The three marks in the logo are a play button, sound bars and a live dot, for videos, music and streams.
+- **Videos:** the top of the page shows the newest long video from YouTube channel `UCIa-bzHuoaBa6HxGaRTyA7g`, or the newest Short if there are no long ones. Other uploads go in a row underneath.
 - That channel also carries Byco's web design videos. Titles that mention websites, web design or Byco are left out by the `BYCO` pattern in the script, and so is anything YouTube has no thumbnail for.
-- **Listen** has a track list typed into the HTML. Update it when new music comes out.
-- **Live** is Twitch channel `nshinjii`.
+- **Music:** the track list and the number of tracks are typed into the HTML. Update them when new music comes out.
+- **Streams:** Twitch channel `nshinjii`.
 - YouTube, Spotify and Twitch load only when someone presses play. If that changes, update `privacy.html`.
 
 ## Publishing and automatic updates
